@@ -1,0 +1,14 @@
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\bin\Debug\net10.0\CorridaDeDados.ConsoleApp.exe
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\bin\Debug\net10.0\CorridaDeDados.ConsoleApp.deps.json
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\bin\Debug\net10.0\CorridaDeDados.ConsoleApp.runtimeconfig.json
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\bin\Debug\net10.0\CorridaDeDados.ConsoleApp.dll
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\bin\Debug\net10.0\CorridaDeDados.ConsoleApp.pdb
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\CorridaDeDados.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\CorridaDeDados.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\CorridaDeDados.ConsoleApp.AssemblyInfo.cs
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\CorridaDeDados.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\CorridaDeDados.ConsoleApp.dll
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\refint\CorridaDeDados.ConsoleApp.dll
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\CorridaDeDados.ConsoleApp.pdb
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\CorridaDeDados.ConsoleApp.genruntimeconfig.cache
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\ref\CorridaDeDados.ConsoleApp.dll
