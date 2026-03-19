@@ -12,3 +12,4 @@ C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados
 C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\CorridaDeDados.ConsoleApp.pdb
 C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\CorridaDeDados.ConsoleApp.genruntimeconfig.cache
 C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\ref\CorridaDeDados.ConsoleApp.dll
+C:\Users\kauan\Documents\CursoADP\AtividadeCorrida\CorridaDeDados\CorridaDeDados.ConsoleApp\obj\Debug\net10.0\CorridaDeDados.ConsoleApp.sourcelink.json
