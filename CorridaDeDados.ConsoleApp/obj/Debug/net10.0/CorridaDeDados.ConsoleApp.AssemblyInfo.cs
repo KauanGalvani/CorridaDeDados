@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CorridaDeDados.ConsoleApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+55fb1cd4c172c4535633def435d8a3cd362d683e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+73e018f6f9b0a853c1c1ea892cda3be070ad7a8f")]
 [assembly: System.Reflection.AssemblyProductAttribute("CorridaDeDados.ConsoleApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CorridaDeDados.ConsoleApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
